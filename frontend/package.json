@@ -1,0 +1,9 @@
+{
+  "name": "frontend-wrapper",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ai-learning-assistant run dev",
+    "build": "npm --prefix ai-learning-assistant run build",
+    "preview": "npm --prefix ai-learning-assistant run preview"
+  }
+}
